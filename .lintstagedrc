@@ -1,0 +1,5 @@
+{
+    "*": "prettier --ignore-unknown --write",
+    "*.{js,mjs,cjs,ts,tsx}": "eslint",
+    "*.{ts,tsx}": "tsc-files --noEmit"
+}
